@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: spring-modulith-example
+  jpa:
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true
+
+logging:
+  level:
+    com.example.shop: debug
